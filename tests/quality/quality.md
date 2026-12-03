@@ -294,7 +294,7 @@ Poprawka dotyczy przede wszystkim pytania P4. Zielony
 komunikat „Article published” ma jednoznacznie informować
 użytkownika o pomyślnym zakończeniu publikacji.
 
-![Widok artykułu po poprawie](./krok-6_fix.png.png)
+![Widok artykułu po poprawie](./krok-6_fix.png)
 
 
 Ponownej ocenie podlega heurystyka H1 Nielsena – widoczność
