@@ -282,6 +282,7 @@ To samo zadanie (rejestracja, tworzenie i publikacja artykułu) wykono bez użyc
 **Wybrane narzędzie:** Lighthouse (kategoria *Accessibility*), wbudowany w Chrome DevTools.
 
 Wyniki analizy przedstawiono w zrzucie ekranu `![Krok 6](screenshots/krok-7.png)`.
+Propozycje programu lighthouse to powiększenie czcionki, przyspieszenie javascript
 
 ## 2.7 Porównanie kontroli ręcznej i narzędziowej
 
