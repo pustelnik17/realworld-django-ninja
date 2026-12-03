@@ -36,7 +36,7 @@ Utworzenie artykułu to główna funkcja platformy o celu publikowania treści, 
 
 ### User story
 
-> Jako nowa użytkowniczka platformy chcę założyć konto i opublikować swój pierwszy artykuł, aby podzielić się wiedzą z czytelnikami i mieć pewność, że artykuł jest opublikowany.
+> Jako nowa użytkowniczka platformy chcę móc opublikować swóje artykuł, aby podzielić się wiedzą moją i nowinkami technicznymi z czytelnikami.
 
 **Kryteria akceptacji:** konto zostało utworzone; artykuł z tytułem, opisem, treścią i tagami został opublikowany; użytkowniczka widzi swój opublikowany artykuł.
 
