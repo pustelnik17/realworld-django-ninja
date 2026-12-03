@@ -46,8 +46,6 @@ Strona główna https://demo.realworld.show otwarta po raz pierwszy, w przegląd
 
 ## 1.2 Wędrówka poznawcza
 
-**Sposób wykonania.** Zadanie wykonujemy krok po kroku jako persona. Przy każdym kroku robimy zrzut ekranu z zaznaczoną akcją użytkownika (np. czerwona ramka i podpis) i odpowiadamy na cztery pytania. Zrzuty zapisujemy w katalogu `screenshots/` pod nazwami `krok-1.png` itd.
-
 
 **Pytania wędrówki (dla każdego kroku):**
 
