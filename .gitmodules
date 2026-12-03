@@ -10,3 +10,6 @@
 	path = realworld
 	url = https://github.com/realworld-apps/realworld.git
     ignore = dirty
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/dkosiorekpwr/angular-realworld-example-app.git
