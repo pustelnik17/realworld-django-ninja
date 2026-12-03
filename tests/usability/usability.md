@@ -8,7 +8,7 @@
 | **Adres do badania** | https://demo.realworld.show |
 | **Frontend** | aplikacja demonstracyjna projektu RealWorld |
 | **Uzasadnienie wyboru** | badana wcześniej implementacja systemu Realworld była jedynie backendem, niemożliwe byłoby przeprowadzenie poniższych zadań na nim, więc wybrano inną implementacje systemu. Jest ona hostowana publicznie i nie wymaga instalacji, ma pełne podstawowe funkcje bloga (konto, edytor, artykuły, komentarze, obserwowanie) i ten sam interfejs co każda implementacja RealWorld, a backend z poprzednich etapów (`realworld-django-ninja`) jest zgodny z tym samym API |
-| **Przeglądarka i urządzenie** | uzupełnij: Opera, Windows, Laptop o rozdzielczości 1920 × 1080 i przekąnej ekranu 14 cali. |
+| **Przeglądarka i urządzenie** | Opera, Windows, Laptop o rozdzielczości 1920 × 1080 i przekąnej ekranu 14 cali. |
 | **Data badania** | 30.11.2026 |
 
 
