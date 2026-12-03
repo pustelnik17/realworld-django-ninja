@@ -13,3 +13,6 @@
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/dkosiorekpwr/angular-realworld-example-app.git
+[submodule "frontend_fix"]
+	path = frontend_fix
+	url = https://github.com/dkosiorekpwr/angular-realworld-example-app.git
